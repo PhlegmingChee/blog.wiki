@@ -1,0 +1,2 @@
+Welcome to the blog wiki!
+We will experiment with using the GitHub site as a place to document our project. This seems to be an appropriate use case as a software project lends itself to a running commentary. So why not track an Applied Project the same way. Furthermore it will get the students in the habit of documenting their code. It also allows for students to have a shared space for collaboration.
