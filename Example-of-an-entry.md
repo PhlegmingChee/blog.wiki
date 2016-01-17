@@ -8,16 +8,14 @@ This seems to be a second paragraph.
 
 This is a third paragraph
 
-1 Numbered list item 1.
-2 Numbered list item 2.
+1. Numbered list item 1.
+2. Numbered list item 2.
 
 + unordered list item 1.
 + unordered list item 2.
 
      This is a code block section. Use this to write code
        to retain its indenting.
-       e.g. <php
-               phpinfo();
-            ?>
+       e.g. 
 
 
